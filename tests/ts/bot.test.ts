@@ -1,12 +1,11 @@
 import { Mwn } from '../..';
 import { expect } from 'chai';
+import loginCredentials from '../mocking/loginCredentials';
 
 /**
  * Basic tests to check that the library works with TypeScript
  * ts-mocha tests/ts/bot.test.ts
  */
-
-const loginCredentials = require('../mocking/loginCredentials');
 
 describe('typescript', async function () {
 	this.timeout(5000);
