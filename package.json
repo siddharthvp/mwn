@@ -20,7 +20,7 @@
 		"test:nowiki": "cd tests && mocha batchOperations.bot.test.js date.test.js log.test.js static_utils.test.js title.test.js",
 		"test": "nyc --reporter=lcov --reporter=text mocha tests/",
 		"coveralls": "nyc report --reporter=text-lcov | coveralls",
-		"test:ts": "ts-mocha -p tsconfig.json tests/ts/*",
+		"test:ts": "ts-mocha -p tsconfig.json tests/ts/*.ts",
 		"docs": "cd website && npm start",
 		"docs:api": "typedoc"
 	},
@@ -73,7 +73,7 @@
 		"markdown-link-check": "^3.13.7",
 		"markdownlint-cli2": "^0.7.1",
 		"mocha": "^9.2.2",
-		"mocha-chai-jest-snapshot": "^1.1.2",
+		"mocha-chai-jest-snapshot": "1.1.6",
 		"nock": "^13.1.0",
 		"nyc": "^15.1.0",
 		"prettier": "^2.2.1",
