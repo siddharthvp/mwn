@@ -43,4 +43,7 @@ jobs:
         run: npm run setuplocalwiki
       - run: npm ci
       - uses: actions/download-artifact@v8
+        with:
+          name: build
+          path: build
       - run: npm run test:localwiki && npm run test:nowiki
